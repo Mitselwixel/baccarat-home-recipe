@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/Mitselwixel/baccarat-home-recipe/rank.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 [![reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/Mitselwixel/baccarat-home-recipe/reward.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
-An original inspired-by DIY recipe for recreating the Baccarat Rouge 540 scent profile at home: materials, drop proportions, blending order, dilution, maceration, and safe wear/storage notes, written to `/output/entry.txt` within 1000 characters.
+A compact, original inspired-by recipe for a home blend in the Baccarat Rouge 540 direction. It covers the shopping list, drop proportions for the concentrate, the order to combine everything, dilution to a finished spray, maceration time, and basic safety and storage notes. Running the script writes the entry text to `entry.txt` in the chosen output directory.
 
 Run locally: `MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py`
 

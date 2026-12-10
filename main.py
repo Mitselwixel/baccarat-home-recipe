@@ -1,4 +1,7 @@
+"""Write the Baccarat Rouge home-recipe entry to the output directory."""
+
 import os
+from pathlib import Path
 
 ENTRY = """Inspired-by home blend (not the commercial formula) for a 10ml spray.
 From a perfumery supplier: 10% dilutions in DPG/ethanol of ambroxan, ethyl maltol (sugar-cane sweetness), jasmine absolute, fir balsam, oakmoss; saffron, amberwood and ambergris accords; Atlas cedarwood oil; perfumer's alcohol (or 190-proof ethanol), 10ml glass atomizer, pipettes.
@@ -9,11 +12,11 @@ Patch-test first (oakmoss/jasmine can irritate); away from flame/eyes. Store upr
 """
 
 
-def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+def main() -> None:
+    """Create the output directory if needed, then write the entry file."""
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(ENTRY, encoding="utf-8")
 
 
 if __name__ == "__main__":
